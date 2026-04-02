@@ -1,0 +1,5 @@
+
+PS E:\School\1GRADUATION-SEMESTER\ECE 1400 Fundementials of Engineering computing\lab\lab05> gcc Exercise5.c -o Exercise5
+PS E:\School\1GRADUATION-SEMESTER\ECE 1400 Fundementials of Engineering computing\lab\lab05> ./Exercise5
+Hello, World!
+PS E:\School\1GRADUATION-SEMESTER\ECE 1400 Fundementials of Engineering computing\lab\lab05>
